@@ -150,16 +150,15 @@ col1, col2, col3, col4 = st.columns(4)
 with col1:
     st.metric(
         "Average (24h)",
-        f"{forecast_df['consumption'].mean():.2f}",
-        "kWh",
-        delta=f"{(forecast_df['consumption'].mean() - df['consumption'].values[-24:].mean()):.2f}"
+        f"{forecast_df['consumption'].mean():.2f} kWh",
+        delta=f"{(forecast_df['consumption'].mean() - df['consumption'].values[-24:].mean()):.2f} kWh"
     )
 with col2:
-    st.metric("Peak (24h)", f"{forecast_df['consumption'].max():.2f}", "kWh")
+    st.metric("Peak (24h)", f"{forecast_df['consumption'].max():.2f} kWh")
 with col3:
-    st.metric("Minimum (24h)", f"{forecast_df['consumption'].min():.2f}", "kWh")
+    st.metric("Minimum (24h)", f"{forecast_df['consumption'].min():.2f} kWh")
 with col4:
-    st.metric("Total (24h)", f"{forecast_df['consumption'].sum():.2f}", "kWh")
+    st.metric("Total (24h)", f"{forecast_df['consumption'].sum():.2f} kWh")
 
 # About section
 st.markdown("---")
